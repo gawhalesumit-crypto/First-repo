@@ -365,16 +365,4 @@
     </script>
 </body>
 </html>
-bezier(0.1, 0.8, 0.3, 1)',
-                        fill: 'forwards'
-                    });
-                    
-                    setTimeout(() => {
-                        confetti.remove();
-                    }, animationDuration * 1000);
-                }
-            }
-        });
-    </script>
-</body>
-</html>
+
